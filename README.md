@@ -9,15 +9,20 @@ the version it reports.
 
 ## Install prebuilt binary
 
-See the releases page for binaries.
+See the [releases page](https://github.com/jc21/s3cmd-go/releases) for binaries.
 
 ## Install from source
-
 
 Go 1.27.5 or newer is needed to build.
 
 ```sh
-go build -o s3cmd ./cmd/s3cmd     # or: make build
+go install github.com/jc21/s3cmd-go/cmd/s3cmd@latest
+go build -o s3cmd ./cmd/s3cmd
+```
+
+## Configuration
+
+```sh
 ./s3cmd --configure
 ./s3cmd ls
 ```
@@ -45,7 +50,7 @@ Scripts may depend on these, so they work as they do in the Python version:
 - Local files whose names are not valid in the current encoding are skipped
   without a message.
 
-## Differences
+## Differences with original s3cmd package
 
 Fixed, because upstream crashes or loses data:
 
